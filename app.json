@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "NFP Label Generator 2025",
+    "slug": "nfp-label-generator-2025",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.navfibro.labelapp"
+    }
+  }
+}
